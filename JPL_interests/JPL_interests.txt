@@ -1,0 +1,6 @@
+Robotics is a computer science sub-discipline I am especially interested in exploring further because it 
+bridges the gap between software logic and physical interaction with the real world. Unlike programs that 
+exist purely on a screen, robotic systems must process unpredictable input from cameras, LiDAR, and motion 
+sensors in real time, then translate those calculations into precise physical movement through motors and actuators. 
+Learning how algorithms handle path planning, obstacle avoidance, and autonomous decision-making makes programming feel 
+tangible and directly applicable to everyday challenges.
